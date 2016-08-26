@@ -4,8 +4,11 @@
     * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki#requirements-and-dependencies)
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki#installation)
 * [Usage](https://github.com/Flymob/iOS-SDK/wiki#usage)
-    * [Gradle (jcenter)](https://github.com/Flymob/iOS-SDK/wiki#gradle-jcenter)
-    * [Jar integration](https://github.com/Flymob/iOS-SDK/wiki#jar-integration)
+    * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki#interstitial)
+        * [Integration](https://github.com/Flymob/iOS-SDK/wiki#integration)
+        * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki#conclusion)
+    * [Native](https://github.com/Flymob/iOS-SDK/wiki#native)
+        * [Integration](https://github.com/Flymob/iOS-SDK/wiki#integration)
 * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki#interstitial)
     * [Mediation Adapters](https://github.com/Flymob/iOS-SDK/wiki/Mediation-Adapters)
 * [NativeAd](https://github.com/Flymob/iOS-SDK/wiki#nativead)
@@ -25,7 +28,7 @@
 
 ## Usage
 ### Interstitial
-#### Integration & invocation
+#### Integration
 1. Import FlyMob SDK in your View Controller. To listen optional evens you can also implement **FlyMobInterstitialDelegate** protocol:
 
     ```objc
