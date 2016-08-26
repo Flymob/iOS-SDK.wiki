@@ -8,7 +8,7 @@
         * [Integration](https://github.com/Flymob/iOS-SDK/wiki#integration)
         * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki#conclusion)
     * [Native](https://github.com/Flymob/iOS-SDK/wiki#native)
-        * [Integration](#integrationnative)
+        * [Integration](#id-integrationnative)
 
 ## Getting started
 ### Requirements and Dependencies
@@ -79,7 +79,7 @@ Keep in mind following steps:
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 
 ### Native
-<div id='integrationnative'/>
+<div id='id-integrationnative'/>
 #### Integration
 1. Import FlyMob SDK in your View Controller. To listen optional evens you can also implement **FlyMobNativeAdDelegate** protocol:
 
