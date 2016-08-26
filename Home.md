@@ -1,15 +1,5 @@
 # FlyMob iOS SDK
 
-* [Getting started](https://github.com/Flymob/iOS-SDK/wiki#getting-started)
-    * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki#requirements-and-dependencies)
-    * [Installation](https://github.com/Flymob/iOS-SDK/wiki#installation)
-* [Usage](https://github.com/Flymob/iOS-SDK/wiki#usage)
-    * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki#interstitial)
-        * [Integration](https://github.com/Flymob/iOS-SDK/wiki#integration)
-        * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki#conclusion)
-    * [Native](https://github.com/Flymob/iOS-SDK/wiki#native)
-        * [Integration](https://github.com/Flymob/iOS-SDK/wiki#native)
-
 ## Getting started
 ### Requirements and Dependencies
 * iOS 8+
