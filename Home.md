@@ -8,7 +8,7 @@
         * [Integration](https://github.com/Flymob/iOS-SDK/wiki#integration)
         * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki#conclusion)
     * [Native](https://github.com/Flymob/iOS-SDK/wiki#native)
-        * [Integration](#id-integrationnative)
+        * [Integration](https://github.com/Flymob/iOS-SDK/wiki#native)
 
 ## Getting started
 ### Requirements and Dependencies
