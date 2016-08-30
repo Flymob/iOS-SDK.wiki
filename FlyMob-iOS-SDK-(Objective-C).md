@@ -61,7 +61,7 @@
     ```objc
     if (_interstitial.isReady)
     {
-        [_interstitial showFromViewController:self animated:YES completion:nil];
+        [_interstitial showFromViewController:self];
     }
     ```
 
