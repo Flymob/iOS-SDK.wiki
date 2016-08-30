@@ -10,6 +10,7 @@
 2. Drag and drop **FlyMob.framework** into your project (check the *"Copy items into destination group's folder"* option)
 3. Add FlyMob.framework to **Embedded Binaries** section
 ![](https://cloud.githubusercontent.com/assets/1261116/16084222/06ee55a8-3329-11e6-9815-68039e73d52f.png)
+
 #### Cocoapods
 1. Add `pod 'FlyMob'` in your Podfile
 2. Run `pod install`
