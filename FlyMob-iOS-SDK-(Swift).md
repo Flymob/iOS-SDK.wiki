@@ -33,7 +33,7 @@
     ```swift
     let interstitial = FlyMobInterstitial.init(zoneID: 659830)
     ```
-3. Inside **viewWillAppear:** method instantiate **FlyMobInterstitial** and prefetch interstitial ad:
+3. Inside **viewWillAppear:** method assign(optional) **FlyMobInterstitialDelegate** and prefetch interstitial ad:
 
     ```swift
     interstitial.delegate = self
@@ -60,9 +60,9 @@
     // Called when ad controller removed from the screen
     optional public func interstitialDidClose(interstitial: FlyMobInterstitial!)
     ```
-5. If fetch was successful you can present interstitial ad with **showFromViewController:animated:completion:** method:
+5. If fetch was successful you can present interstitial ad with **showFromViewController(viewController: UIViewController!)** method:
 
-    ```objc
+    ```swift
     if interstitial.isReady
     {
         interstitial.showFromViewController(self)
@@ -71,8 +71,8 @@
 
 #### Conclusion
 Keep in mind following steps:
-* In your **viewWillAppear:** method, call **loadAd** to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
-* When you receive load in your delegate method, you can display your ad. Also you can check if your ad is loaded by **isReady** method. If the ad was loaded, but expired by time, you'll receive **interstitialDidExpire:** event in your delegate.
+* In your **viewWillAppear(animated: Bool)** method, call **loadAd** to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
+* When you receive load in your delegate method, you can display your ad. Also you can check if your ad is loaded by **isReady** method. If the ad was loaded, but expired by time, you'll receive **interstitialDidExpire(interstitial: FlyMobInterstitial!)** event in your delegate.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 
 ### Native
