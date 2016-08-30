@@ -30,18 +30,18 @@
     ```
 2. The FlyMob SDK provides a custom class, **FlyMobInterstitial**, that handles fetching and displaying fullscreen interstitial ads. To ensure a smooth experience, you should pre-fetch the content as soon as your View Controller is ready, then display it if the fetch was successful. In the View Controller in which you want to show the interstitial ad, declare a **FlyMobInterstitial** instance variable:
 
-    ```objc
-    let interstitial = FlyMobInterstitial.init(zoneID: 659830);
+    ```swift
+    let interstitial = FlyMobInterstitial.init(zoneID: 659830)
     ```
 3. Inside **viewWillAppear:** method instantiate **FlyMobInterstitial** and prefetch interstitial ad:
 
-    ```objc
-    interstitial.delegate = self;
-    [interstitial loadAd];
+    ```swift
+    interstitial.delegate = self
+    [interstitial loadAd]
     ```
 4. There are several **optional** delegate methods:
 
-    ```objc
+    ```swift
     // Called when the ad is ready to show
     optional public func interstitialDidLoadAd(interstitial: FlyMobInterstitial!)
     
@@ -65,7 +65,7 @@
     ```objc
     if interstitial.isReady
     {
-        interstitial.showFromViewController(self);
+        interstitial.showFromViewController(self)
     }
     ```
 
@@ -80,38 +80,36 @@ Keep in mind following steps:
 #### Integration
 1. Import FlyMob SDK in your View Controller. To listen optional evens you can also implement **FlyMobNativeAdDelegate** protocol:
 
-    ```objc
-    #import <FlyMobSDK/FlyMobSDK.h>
+    ```swift
+    import FlyMobSDK
         
-    @interface TestViewController ()
-    <
-        FlyMobNativeAdDelegate
-    >
+    extension TestViewController : FlyMobNativeAdDelegate {
+    // Handle delegate methods here
+    }
     ```
 2. Use **FlyMobNativeAd** class to fetch native ad:
 
-    ```objc
-    @property(nonatomic, strong) FlyMobNativeAd *nativeAd;
+    ```swift
+    let nativeAd = FlyMobNativeAd.init(zoneID: 624470)
     ...
-    _nativeAd = [FlyMobNativeAd nativeAdWithZoneID:624470];
-    _nativeAd.shouldPreloadImage = YES;
-    _nativeAd.shouldPreloadIcon = YES;
-    _nativeAd.delegate = self;
+    nativeAd.shouldPreloadImage = true
+    nativeAd.shouldPreloadIcon = true
+    nativeAd.delegate = self
         
-    [_nativeAd loadAd];
+    nativeAd.loadAd()
     ```
 3. Optional delegate methods:
 
-    ```objc
-    -(void)nativeAdDidLoadAd:(FlyMobNativeAd *)nativeAd;
-        
-    -(void)nativeAdDidFailToLoadAd:(FlyMobNativeAd *)nativeAd;
-        
-    -(void)nativeAdDidShow:(FlyMobNativeAd *)nativeAd;
-        
-    -(void)nativeAdDidClick:(FlyMobNativeAd *)nativeAd;
-        
-    -(void)nativeAdDidExpire:(FlyMobNativeAd *)nativeAd;
+    ```swift
+    optional public func nativeAdDidLoadAd(nativeAd: FlyMobNativeAd!)
+    
+    optional public func nativeAdDidFailToLoadAd(nativeAd: FlyMobNativeAd!)
+    
+    optional public func nativeAdDidShow(nativeAd: FlyMobNativeAd!)
+    
+    optional public func nativeAdDidClick(nativeAd: FlyMobNativeAd!)
+    
+    optional public func nativeAdDidExpire(nativeAd: FlyMobNativeAd!)
     ```
 4. When your ad successfully you can get all necessary data:
 
