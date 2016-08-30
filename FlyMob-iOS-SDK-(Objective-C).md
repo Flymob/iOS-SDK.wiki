@@ -68,7 +68,7 @@
      
     -(void)interstitialDidClose:(FlyMobInterstitial *)interstitial;
     ```
-5. If fetch was successful you can present interstitial ad with **showFromViewController:animated:completion:** method:
+5. If fetch was successful you can present interstitial ad with **showFromViewController:** method:
 
     ```objc
     if (_interstitial.isReady)
