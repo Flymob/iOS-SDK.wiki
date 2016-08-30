@@ -1,7 +1,5 @@
-## Getting started
-
-* [Getting started](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#getting-started)
-    * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#requirements-and-dependencies)
+* [Getting started](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#getting-started)
+    * [Requirements and Dependencies](https://github.com/Flymhttps://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#requirements-and-dependencies)
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#installation)
         * [Manual](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#manual)
         * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#cocoapods)
@@ -17,6 +15,7 @@
 * Allow arbitrary loads for iOS 9+ in project **info.plist** file:
 ![](https://cloud.githubusercontent.com/assets/1261116/16084221/051bb8a6-3329-11e6-998b-c62ff5239e57.png)
 
+## Getting started
 ### Installation
 #### Manual
 1. Download and unzip the FlyMob iOS SDK
