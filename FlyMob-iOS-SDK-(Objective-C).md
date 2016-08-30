@@ -1,5 +1,5 @@
 * [Getting started](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#getting-started)
-    * [Requirements and Dependencies]https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#requirements-and-dependencies)
+    * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#requirements-and-dependencies)
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#installation)
         * [Manual](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#manual)
         * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#cocoapods)
