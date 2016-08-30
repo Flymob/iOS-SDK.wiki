@@ -19,7 +19,7 @@
 ## Usage
 ### Interstitial
 #### Integration
-1. Import FlyMob SDK in your View Controller. To listen optional evens you can also implement **FlyMobInterstitialDelegate** protocol:
+1. Import FlyMob SDK in your View Controller. To listen optional events you can also implement **FlyMobInterstitialDelegate** protocol:
 
     ```swift
     import FlyMobSDK
@@ -33,7 +33,7 @@
     ```swift
     let interstitial = FlyMobInterstitial.init(zoneID: 659830)
     ```
-3. Inside **viewWillAppear:** method assign(optional) **FlyMobInterstitialDelegate** and prefetch interstitial ad:
+3. Inside **viewWillAppear(animated: Bool)** method assign(optional) **FlyMobInterstitialDelegate** and prefetch interstitial ad:
 
     ```swift
     interstitial.delegate = self
@@ -71,14 +71,14 @@
 
 #### Conclusion
 Keep in mind following steps:
-* In your **viewWillAppear(animated: Bool)** method, call **loadAd** to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
+* In your **viewWillAppear(animated: Bool)** method, call **loadAd()** to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
 * When you receive load in your delegate method, you can display your ad. Also you can check if your ad is loaded by **isReady** method. If the ad was loaded, but expired by time, you'll receive **interstitialDidExpire(interstitial: FlyMobInterstitial!)** event in your delegate.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 
 ### Native
 <div id='id-integrationnative'/>
 #### Integration
-1. Import FlyMob SDK in your View Controller. To listen optional evens you can also implement **FlyMobNativeAdDelegate** protocol:
+1. Import FlyMob SDK in your View Controller. To listen optional events you can also implement **FlyMobNativeAdDelegate** protocol:
 
     ```swift
     import FlyMobSDK
@@ -115,10 +115,10 @@ Keep in mind following steps:
 
     * **iconURL**
     * **imageURL**
-    * **image** - will be nil if **shouldPreloadImage = NO** 
-    * **icon** - will be nil if **shouldPreloadIcon = NO** 
+    * **image** - will be nil if **shouldPreloadImage = false** 
+    * **icon** - will be nil if **shouldPreloadIcon = false** 
     * **cta**
     * **rating**
     * **text**
     * **title**
-5. In order to enable handle the impression and the click automatically you must register the ad's view with the FlyMobNativeAd instance. You should call **registerView:**. Please note that if your NativeAd container will not be registered by **registerView:**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least 1 second).
+5. In order to enable handle the impression and the click automatically you must register the ad's view with the FlyMobNativeAd instance. You should call **registerView(view: UIView)**. Please note that if your NativeAd container will not be registered by **registerView(view: UIView)**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least 1 second).
