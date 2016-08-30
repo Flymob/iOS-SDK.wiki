@@ -37,7 +37,7 @@
 
     ```swift
     interstitial.delegate = self
-    [interstitial loadAd]
+    interstitial.loadAd()
     ```
 4. There are several **optional** delegate methods:
 
