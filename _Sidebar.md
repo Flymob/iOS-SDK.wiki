@@ -1,6 +1,8 @@
 * [Getting started](https://github.com/Flymob/iOS-SDK/wiki#getting-started)
     * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki#requirements-and-dependencies)
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki#installation)
+        * [Manual](https://github.com/Flymob/iOS-SDK/wiki#manual)
+        * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki#cocoapods)
 * [Usage](https://github.com/Flymob/iOS-SDK/wiki#usage)
     * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki#interstitial)
         * [Integration](https://github.com/Flymob/iOS-SDK/wiki#integration)
