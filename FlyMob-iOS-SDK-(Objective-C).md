@@ -2,13 +2,13 @@
     * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#requirements-and-dependencies)
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#installation)
         * [Manual](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#manual)
-        * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#cocoapods)
-* [Usage](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#usage)
-    * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#interstitial)
-        * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#integration)
-        * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#conclusion)
-    * [Native](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#native)
-        * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objectice-C)#native)
+        * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#cocoapods)
+* [Usage](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#usage)
+    * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#interstitial)
+        * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#integration)
+        * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#conclusion)
+    * [Native](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#native)
+        * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#native)
 
 ### Requirements and Dependencies
 * iOS 8+
