@@ -3,6 +3,7 @@
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#installation)
         * [Manual](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#manual)
         * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#cocoapods)
+        * [Cartage](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#cartage)
 * [Usage](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#usage)
     * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#interstitial)
         * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#integration)
@@ -27,6 +28,11 @@
 1. Add `pod 'FlyMob'` in your Podfile
 2. Run `pod install`
 
+
+#### Cartage
+1. Add `github "Flymob/iOS-SDK" >= 1.4.3` in your Cartfile
+2. Run `carthage update --platform iOS`
+3. Drag the built .framework binaries into your application’s Xcode project
 
 ## Usage
 ### Interstitial
