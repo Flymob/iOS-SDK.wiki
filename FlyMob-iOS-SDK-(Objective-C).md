@@ -158,7 +158,7 @@ Keep in mind following steps:
     ```objc
     @property(nonatomic, strong) FlyMobRewardedVideo *rewardedVideo;
     ```
-3. Inside **viewWillAppear:** method instantiate **FlyMobRewardedVideo** and prefetch interstitial ad:
+3. Inside **viewWillAppear:** method instantiate **FlyMobRewardedVideo** and prefetch ad:
 
     ```objc
     _rewardedVideo = [FlyMobRewardedVideo rewardedVideoWithZoneID:659830];
