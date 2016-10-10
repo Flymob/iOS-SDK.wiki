@@ -10,6 +10,8 @@
         * [Conclusion](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#conclusion)
     * [Native](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#native)
         * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#native)
+    * [Rewarded Video](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#rewarded)
+        * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Objective-C)#rewarded)
 
 ### Requirements and Dependencies
 * iOS 8+
@@ -138,3 +140,60 @@ Keep in mind following steps:
     * **text**
     * **title**
 5. In order to enable handle the impression and the click automatically you must register the ad's view with the FlyMobNativeAd instance. You should call **registerView:**. Please note that if your NativeAd container will not be registered by **registerView:**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least 1 second).
+
+### Rewarded Video
+#### Integration
+1. Import FlyMob SDK in your View Controller. To listen optional evens you can also implement **FlyMobRewardedVideoDelegate** protocol:
+
+    ```objc
+    #import <FlyMobSDK/FlyMobSDK.h>
+    
+    @interface TestViewController ()
+    <
+        FlyMobRewardedVideoDelegate
+    >
+    ```
+2. The FlyMob SDK provides a custom class, **FlyMobRewardedVideo**, that handles fetching and displaying rewarded videos. To ensure a smooth experience, you should pre-fetch the content as soon as your View Controller is ready, then display it if the fetch was successful. In the View Controller in which you want to show the interstitial ad, declare a **FlyMobRewardedVideo** instance variable:
+
+    ```objc
+    @property(nonatomic, strong) FlyMobRewardedVideo *rewardedVideo;
+    ```
+3. Inside **viewWillAppear:** method instantiate **FlyMobRewardedVideo** and prefetch interstitial ad:
+
+    ```objc
+    _rewardedVideo = [FlyMobRewardedVideo rewardedVideoWithZoneID:659830];
+    _rewardedVideo.delegate = self;
+    [_rewardedVideo loadAd];
+    ```
+4. There are several **optional** delegate methods:
+
+    ```objc
+    -(void)rewardedVideoDidLoadAd:(FlyMobRewardedVideo *)rewardedVideo;
+
+    -(void)rewardedVideoDidFailToLoadAd:(FlyMobRewardedVideo *)rewardedVideo
+                                  error:(NSError *)error;
+
+    -(void)rewardedVideoDidShow:(FlyMobRewardedVideo *)rewardedVideo;
+
+    -(void)rewardedVideoDidComplete:(FlyMobRewardedVideo *)rewardedVideo;
+
+    -(void)rewardedVideoDidStart:(FlyMobRewardedVideo *)rewardedVideo;
+
+    -(void)rewardedVideoDidClose:(FlyMobRewardedVideo *)rewardedVideo;
+
+    -(void)rewardedVideoDidExpire:(FlyMobRewardedVideo *)rewardedVideo;
+    ```
+5. If fetch was successful you can present interstitial ad with **showFromViewController:** method:
+
+    ```objc
+    if (_rewardedVideo.isReady)
+    {
+        [_rewardedVideo showFromViewController:self];
+    }
+    ```
+
+#### Conclusion
+Keep in mind following steps:
+* In your **viewWillAppear:** method, call **loadAd** to begin prefetching the ad. It’s important to fetch rewarded video content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
+* When you receive load in your delegate method, you can display your ad. Also you can check if your ad is loaded by **isReady** method. If the ad was loaded, but expired by time, you'll receive **rewardedVideoDidExpire:** event in your delegate.
+* You can add logic to the other rewarded video lifecycle methods to handle what should happen when your user interacts with the ad.
