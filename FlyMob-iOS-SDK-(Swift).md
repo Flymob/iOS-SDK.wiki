@@ -53,7 +53,7 @@
     ```swift
     let interstitial = FlyMobInterstitial.init(zoneID: 659830)
     ```
-3. Inside **viewWillAppear(animated: Bool)** method assign(optional) **FlyMobInterstitialDelegate** and prefetch interstitial ad:
+3. Inside **viewWillAppear(_ animated: Bool)** method assign(optional) **FlyMobInterstitialDelegate** and prefetch interstitial ad:
 
     ```swift
     interstitial.delegate = self
@@ -62,37 +62,31 @@
 4. There are several **optional** delegate methods:
 
     ```swift
-    // Called when the ad is ready to show
-    optional public func interstitialDidLoadAd(interstitial: FlyMobInterstitial!)
-    
-    // Called when initial load request failed. No retry will be done
-    optional public func interstitialDidFailToLoadAd(interstitial: FlyMobInterstitial!, error: NSError!)
-    
-    // Called when ad controller become visible
-    optional public func interstitialDidShow(interstitial: FlyMobInterstitial!)
-    
-    // Any click inside ad controller
-    optional public func interstitialDidClick(interstitial: FlyMobInterstitial!)
-    
-    // Called in 15 min after initial loading
-    optional public func interstitialDidExpire(interstitial: FlyMobInterstitial!)
-    
-    // Called when ad controller removed from the screen
-    optional public func interstitialDidClose(interstitial: FlyMobInterstitial!)
+    optional public func interstitialDidLoadAd(_ interstitial: FlyMobInterstitial!)
+
+    optional public func interstitialDidFail(toLoadAd interstitial: FlyMobInterstitial!, error: Error!)
+
+    optional public func interstitialDidShow(_ interstitial: FlyMobInterstitial!)
+
+    optional public func interstitialDidClick(_ interstitial: FlyMobInterstitial!)
+
+    optional public func interstitialDidClose(_ interstitial: FlyMobInterstitial!)
+
+    optional public func interstitialDidExpire(_ interstitial: FlyMobInterstitial!)
     ```
 5. If fetch was successful you can present interstitial ad with **showFromViewController(viewController: UIViewController!)** method:
 
     ```swift
     if interstitial.isReady
     {
-        interstitial.showFromViewController(self)
+        interstitial.show(from: self)
     }
     ```
 
 #### Conclusion
 Keep in mind following steps:
-* In your **viewWillAppear(animated: Bool)** method, call **loadAd()** to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
-* When you receive load in your delegate method, you can display your ad. Also you can check if your ad is loaded by **isReady** method. If the ad was loaded, but expired by time, you'll receive **interstitialDidExpire(interstitial: FlyMobInterstitial!)** event in your delegate.
+* In your **viewWillAppear(_ animated: Bool)** method, call **loadAd()** to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your View Controller is ready, but you may also choose to do it based on events in your app, like beginning a game level.
+* When you receive load in your delegate method, you can display your ad. Also you can check if your ad is loaded by **isReady** method. If the ad was loaded, but expired by time, you'll receive **interstitialDidExpire(_ interstitial: FlyMobInterstitial!)** event in your delegate.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 
 ### Native
@@ -121,15 +115,15 @@ Keep in mind following steps:
 3. Optional delegate methods:
 
     ```swift
-    optional public func nativeAdDidLoadAd(nativeAd: FlyMobNativeAd!)
-    
-    optional public func nativeAdDidFailToLoadAd(nativeAd: FlyMobNativeAd!)
-    
-    optional public func nativeAdDidShow(nativeAd: FlyMobNativeAd!)
-    
-    optional public func nativeAdDidClick(nativeAd: FlyMobNativeAd!)
-    
-    optional public func nativeAdDidExpire(nativeAd: FlyMobNativeAd!)
+    optional public func nativeAdDidLoad(_ nativeAd: FlyMobNativeAd!)
+
+    optional public func nativeAdDidFail(toLoad nativeAd: FlyMobNativeAd!, error: Error!)
+
+    optional public func nativeAdDidShow(_ nativeAd: FlyMobNativeAd!)
+
+    optional public func nativeAdDidClick(_ nativeAd: FlyMobNativeAd!)
+
+    optional public func nativeAdDidExpire(_ nativeAd: FlyMobNativeAd!)
     ```
 4. When your ad successfully you can get all necessary data:
 
