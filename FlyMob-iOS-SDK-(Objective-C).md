@@ -32,7 +32,7 @@
 3. Drag the built .framework binaries into your application’s Xcode project
 
 #### Known issues
-FlyMob SDK distributed as fat binary it means that framework contains executables for all architectures including i386 and x86_64. It is important to know this when uploading to Appstore. So you need to strip extra architectures. Add the following script to `Build phases`:
+FlyMob SDK distributed as fat binary it means that framework contains executables for all architectures including i386 and x86_64. It is important to know when uploading to the AppStore. So you need to strip extra architectures. Add the following script to `Build phases`:
 ```bash
 APP_PATH="${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
 
