@@ -2,8 +2,8 @@
     * [Requirements and Dependencies](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#requirements-and-dependencies)
     * [Installation](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#installation)
         * [Manual](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#manual)
-        * [Cocoapods](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#cocoapods)
         * [Cartage](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#cartage)
+        * [Known issues](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#known-issues)
 * [Usage](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#usage)
     * [Interstitial](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#interstitial)
         * [Integration](https://github.com/Flymob/iOS-SDK/wiki/FlyMob-iOS-SDK-(Swift)#integration)
@@ -26,15 +26,39 @@
 3. Add FlyMob.framework to **Embedded Binaries** section
 ![](https://cloud.githubusercontent.com/assets/1261116/16084222/06ee55a8-3329-11e6-9815-68039e73d52f.png)
 
-#### Cocoapods
-1. Add `pod 'FlyMob'` in your Podfile
-2. Run `pod install`
-
-
 #### Cartage
 1. Add `github "Flymob/iOS-SDK" >= 1.4.3` in your Cartfile
 2. Run `carthage update --platform iOS`
 3. Drag the built .framework binaries into your application’s Xcode project
+
+#### Known issues
+FlyMob SDK distributed as fat binary it means that framework contains executables for all architectures including i386 and x86_64. It makes sense when uploading to the AppStore. So you need to strip extra architectures. Add the following script to `Build phases`:
+```bash
+APP_PATH="${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
+
+find "$APP_PATH" -name '*.framework' -type d | while read -r FRAMEWORK
+do
+    FRAMEWORK_EXECUTABLE_NAME=$(defaults read "$FRAMEWORK/Info.plist" CFBundleExecutable)
+    FRAMEWORK_EXECUTABLE_PATH="$FRAMEWORK/$FRAMEWORK_EXECUTABLE_NAME"
+
+    EXTRACTED_ARCHS=()
+
+    for ARCH in $ARCHS
+    do
+        lipo -extract "$ARCH" "$FRAMEWORK_EXECUTABLE_PATH" -o "$FRAMEWORK_EXECUTABLE_PATH-$ARCH"
+        EXTRACTED_ARCHS+=("$FRAMEWORK_EXECUTABLE_PATH-$ARCH")
+    done
+
+    lipo -o "$FRAMEWORK_EXECUTABLE_PATH-merged" -create "${EXTRACTED_ARCHS[@]}"
+    rm "${EXTRACTED_ARCHS[@]}"
+
+    rm "$FRAMEWORK_EXECUTABLE_PATH"
+    mv "$FRAMEWORK_EXECUTABLE_PATH-merged" "$FRAMEWORK_EXECUTABLE_PATH"
+
+done
+```
+
+Or you can strip framework manually using command: `lipo -remove i386 -remove x86_64 FlyMobSDK.framework/FlyMobSDK -output FlyMobSDKLight`
 
 ## Usage
 ### Interstitial
