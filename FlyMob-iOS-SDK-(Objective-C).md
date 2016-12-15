@@ -185,7 +185,7 @@ Keep in mind following steps:
 3. Inside **viewWillAppear:** method instantiate **FlyMobRewardedVideo** and prefetch ad:
 
     ```objc
-    _rewardedVideo = [FlyMobRewardedVideo rewardedVideoWithZoneID:659830];
+    _rewardedVideo = [FlyMobRewardedVideo rewardedVideoWithZoneID:759265];
     _rewardedVideo.delegate = self;
     [_rewardedVideo loadAd];
     ```
