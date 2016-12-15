@@ -81,7 +81,7 @@ Or you can strip framework manually using command: `lipo -remove i386 -remove x8
 3. Inside **viewWillAppear:** method instantiate **FlyMobInterstitial** and prefetch interstitial ad:
 
     ```objc
-    _interstitial = [FlyMobInterstitial interstitialWithZoneID:659830];
+    _interstitial = [FlyMobInterstitial interstitialWithZoneID:934103];
     _interstitial.delegate = self;
     [_interstitial loadAd];
     ```
@@ -133,7 +133,7 @@ Keep in mind following steps:
     ```objc
     @property(nonatomic, strong) FlyMobNativeAd *nativeAd;
     ...
-    _nativeAd = [FlyMobNativeAd nativeAdWithZoneID:624470];
+    _nativeAd = [FlyMobNativeAd nativeAdWithZoneID:934107];
     _nativeAd.shouldPreloadImage = YES;
     _nativeAd.shouldPreloadIcon = YES;
     _nativeAd.delegate = self;
