@@ -75,7 +75,7 @@ Or you can strip framework manually using command: `lipo -remove i386 -remove x8
 2. The FlyMob SDK provides a custom class, **FlyMobInterstitial**, that handles fetching and displaying fullscreen interstitial ads. To ensure a smooth experience, you should pre-fetch the content as soon as your View Controller is ready, then display it if the fetch was successful. In the View Controller in which you want to show the interstitial ad, declare a **FlyMobInterstitial** instance variable:
 
     ```swift
-    let interstitial = FlyMobInterstitial.init(zoneID: 659830)
+    let interstitial = FlyMobInterstitial.init(zoneID: 934103)
     ```
 3. Inside **viewWillAppear(_ animated: Bool)** method assign(optional) **FlyMobInterstitialDelegate** and prefetch interstitial ad:
 
@@ -128,7 +128,7 @@ Keep in mind following steps:
 2. Use **FlyMobNativeAd** class to fetch native ad:
 
     ```swift
-    let nativeAd = FlyMobNativeAd.init(zoneID: 624470)
+    let nativeAd = FlyMobNativeAd.init(zoneID: 934107)
     ...
     nativeAd.shouldPreloadImage = true
     nativeAd.shouldPreloadIcon = true
@@ -175,7 +175,7 @@ Keep in mind following steps:
 2. The FlyMob SDK provides a custom class, **FlyMobRewardedVideo**, that handles fetching and displaying rewarded videos. To ensure a smooth experience, you should pre-fetch the content as soon as your View Controller is ready, then display it if the fetch was successful. In the View Controller in which you want to show the interstitial ad, declare a **FlyMobRewardedVideo** instance variable:
 
     ```swift
-    let rewardedVideo = FlyMobRewardedVideo.init(zoneID: 659830)
+    let rewardedVideo = FlyMobRewardedVideo.init(zoneID: 759265)
     ```
 3. Inside **viewWillAppear(_ animated: Bool)** method instantiate **FlyMobRewardedVideo** and prefetch ad:
 
