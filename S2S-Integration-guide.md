@@ -1,15 +1,15 @@
 **Table of contents**
 
 * [Introduction](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
-Ad request
-Request Interstitial ad
-Fields description
-Example of request
-Response format
-Response example
-Request Native Ad
-Response format
-Response example
+* [Ad request](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+* [Request Interstitial ad](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+    * [Fields description](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+    * [Example of request](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+    * [Response format](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+    * [Response example](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+* [Request Native Ad](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+    * [Response format](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
+    * [Response example](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
 
 
 ## Introduction
