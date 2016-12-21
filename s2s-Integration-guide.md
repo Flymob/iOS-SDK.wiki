@@ -38,7 +38,7 @@ Query method: POST
     <td>"api_version" : 10</td>
   </tr>
   <tr>
-    <th colspan='5'>ad</th>
+    <td colspan='5'><b>ad</b></td>
   </tr>
   <tr>
     <td></td>
@@ -106,7 +106,7 @@ Query method: POST
     <td>"testing": true</td>
   </tr>
   <tr>
-    <th colspan='5'>user</th>
+    <td colspan='5'><b>user</b></td>
   </tr>
   <tr>
     <td></td>
@@ -126,14 +126,14 @@ Query method: POST
     <td></td>
     <td>mcc (int)</td>
     <td>no</td>
-    <td><a href='http://www.mcc-mnc.com/'>MCC</a></td>
+    <td><a href='http://www.mcc-mnc.com/' target='_blank'>MCC</a></td>
     <td></td>
   </tr>
   <tr>
     <td></td>
     <td>mnc (int)</td>
     <td>no</td>
-    <td><a href='http://www.mcc-mnc.com/'>MNC</a></td>
+    <td><a href='http://www.mcc-mnc.com/' target='_blank'>MNC</a></td>
     <td></td>
   </tr>
   <tr>
@@ -153,7 +153,7 @@ Query method: POST
     <td>+180.0</td>
   </tr>
   <tr>
-    <th colspan='5'>device</th>
+    <td colspan='5'><b>device</b></td>
   </tr>
   <tr>
     <td></td>
@@ -163,35 +163,35 @@ Query method: POST
     <td></td>
     <td>android_id - (string)</td>
     <td>no*</td>
-    <td><a href='https://developer.android.com/reference/android/provider/Settings.Secure.html?hl=ru#ANDROID_ID)'>Android ID</a></td>
+    <td><a href='https://developer.android.com/reference/android/provider/Settings.Secure.html?hl=ru#ANDROID_ID)' target='_blank'>Android ID</a></td>
     <td>a6c4d4e607cf4e09</td>
   </tr>
   <tr>
     <td></td>
     <td>google_id - (string)</td>
     <td>no*</td>
-    <td><a href='https://developer.android.com/intl/ru/google/play-services/id.html'>Google Play ID</a></td>
+    <td><a href='https://developer.android.com/intl/ru/google/play-services/id.html' target='_blank'>Google Play ID</a></td>
     <td>5a661588-c93d-4b01-8711-31f97c9d3eca</td>
   </tr>
   <tr>
     <td></td>
     <td>apple_id - (string)</td>
     <td>no*</td>
-    <td><a href='https://developer.apple.com/reference/adsupport/asidentifiermanager'>apple advertising id</a></td>
+    <td><a href='https://developer.apple.com/reference/adsupport/asidentifiermanager' target='_blank'>apple advertising id</a></td>
     <td>b2b398d5-726d-4085-b52d-4d2ced3f05bb</td>
   </tr>
   <tr>
     <td></td>
     <td>mac - (string)</td>
     <td>no*</td>
-    <td><a href='https://en.wikipedia.org/wiki/MAC_address'>device mac-address</a></td>
+    <td><a href='https://en.wikipedia.org/wiki/MAC_address' target='_blank'>device mac-address</a></td>
     <td>70:72:0d:88:f8:e3</td>
   </tr>
   <tr>
     <td></td>
     <td>imei - (string)</td>
     <td>no*</td>
-    <td><a href='https://en.wikipedia.org/wiki/International_Mobile_Station_Equipment_Identity'>device IMEI</a></td>
+    <td><a href='https://en.wikipedia.org/wiki/International_Mobile_Station_Equipment_Identity' target='_blank'>device IMEI</a></td>
     <td>358194051697711</td>
   </tr>
   <tr>
@@ -247,7 +247,7 @@ Query method: POST
     <td>os_code (int)
 </td>
     <td>no</td>
-    <td><a href='http://developer.android.com/intl/ru/reference/android/os/Build.VERSION_CODES.html'>OS Codes</a></td>
+    <td><a href='http://developer.android.com/intl/ru/reference/android/os/Build.VERSION_CODES.html' target='_blank'>OS Codes</a></td>
     <td>"os_code":22</td>
   </tr>
   <tr>
@@ -292,7 +292,7 @@ Query method: POST
     <td>scale (float)
 </td>
     <td>no</td>
-    <td><a href='http://developer.android.com/intl/ru/reference/android/util/DisplayMetrics.html#density'>Scale</a></td>
+    <td><a href='http://developer.android.com/intl/ru/reference/android/util/DisplayMetrics.html#density' target='_blank'>Scale</a></td>
     <td></td>
   </tr>
 </table>
@@ -311,7 +311,7 @@ Query method: POST
    },
    "device":{ 
       "utc_offset":120,
-      "locale":"en_US"
+      "locale":"en_US",
       "ids":{
           "android_id":"a6c4d4e607cf4e09",
           "imei":"358194051697711" 
@@ -337,7 +337,7 @@ beacon - (string, impression link)
 "browser": false,
 "html": "<html> <body> Rich Media HTML5 creative </body> </html>",
 "native": null,
-"refresh": 0
+"refresh": 0,
 "beacon": "http://api.mobads4app.com/beacon.gif?banner=xxxxxxx&p=7rXKtgfJruiLNzudafXksJ0aILr3kBaJc_nb5QgVTDv3p42X6egHMddKKoMy7ie6bMRCCPt3U5yQ0OPXzLwTR9xsYwkfLppXgvRCcT0-2COj1mIUJBbUK4S5poSV21u21S3fXjGS931E-Cty-ZO_ui_X7k1IEClL6R5FbvyIHJshiLZvpA5eYJ4kDe87Vb7MeEA5sDUj3YGpX5oGL07v4IO_4qgeTNPSGUz-fu2fDyIoEeo-9pAkceOLQStWkAHRINXHos7DizF8eUGO3MOqP2KUZu51ogwZ1ZBPEWHko8uk-pePcCyHaTLlPSBteA%3D%3D&zone=xxxxxx"
 }
 ```
@@ -383,3 +383,5 @@ browser - (bool, if false - app link is a link to store)
     "refresh": 0
 }
 ```
+
+
