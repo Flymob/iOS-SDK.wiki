@@ -16,7 +16,7 @@ Accept : application/json
 
 ## Request Interstitial ad
 
-URI: [http://api.mobads4app.com/req](http://api.mobads4app.com/req){:target="_blank"}
+URI: [http://api.mobads4app.com/req](http://api.mobads4app.com/req)
 
 Query method: POST
 
