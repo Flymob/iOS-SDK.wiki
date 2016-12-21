@@ -126,7 +126,7 @@ Query method: POST
     <td></td>
     <td>mcc (int)</td>
     <td>no</td>
-    <td><a href='http://www.mcc-mnc.com/' target='_blank'>MCC</a></td>
+    <td><a href="http://www.mcc-mnc.com/" target="_blank">MCC</a></td>
     <td></td>
   </tr>
   <tr>
