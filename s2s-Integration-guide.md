@@ -1,5 +1,3 @@
-[a link](http://example.com){:target="_blank"}
-
 **Table of contents**
 
 [TOC]
