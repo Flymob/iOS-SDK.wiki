@@ -8,8 +8,8 @@
     * [Response format](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#response-format)
     * [Response example](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#response-example)
 * [Request Native Ad](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#request-native-ad)
-    * [Response format](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#native-response-format)
-    * [Response example](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#native-response-example)
+    * [Response format](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#response-format)
+    * [Response example](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#response-example)
 
 
 ## Introduction
