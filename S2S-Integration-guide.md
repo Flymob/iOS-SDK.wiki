@@ -331,7 +331,7 @@ Query method: POST
 }
 ```
 
-### Response format
+### Interstitial response format
 
 html - (string, html)
 refresh - (int, not used...)
@@ -340,7 +340,7 @@ beacon - (string, impression link)
 
 **In order to properly track number of impressions in statistic please fire up beacon link when you are showing ads.**
 
-### Response example
+### Interstitial response example
 
 ```json
 {
@@ -361,7 +361,7 @@ Query method: POST
 
 **Request format same than interstitial**
 
-### Response format
+### Native response format
 
 refresh - (int, not used...)
 browser - (bool, if false - app link is a link to store)
@@ -376,7 +376,7 @@ browser - (bool, if false - app link is a link to store)
     title - (string, title)
 
 
-### Response example
+### Native response example
 ```json
 {
     "browser": false,
