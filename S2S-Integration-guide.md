@@ -334,8 +334,11 @@ Query method: POST
 ### Interstitial response format
 
 html - (string, html)
+
 refresh - (int, not used...)
+
 browser - (bool, if false - app link is a link to store)
+
 beacon - (string, impression link)
 
 **In order to properly track number of impressions in statistic please fire up beacon link when you are showing ads.**
@@ -364,15 +367,25 @@ Query method: POST
 ### Native response format
 
 refresh - (int, not used...)
+
 browser - (bool, if false - app link is a link to store)
+
 **native**
+
     beacon - (string, impression link)
+
     clickurl - (string, link to open)
+
     cta - (string, call to action)
+
     icon - (string, link to icon)
+
     image - (string, link to image)
+
     rating - (float, rating)
+
     text - (string, text)
+
     title - (string, title)
 
 
