@@ -1,4 +1,4 @@
-**Table of contents**-
+**Table of contents**
 
 * [Introduction](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#introduction)
 * [Ad request](https://github.com/Flymob/iOS-SDK/wiki/s2s-Integration-guide#ad-request)
